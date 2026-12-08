@@ -36,7 +36,7 @@
   if (form) {
     const status = document.getElementById('form-status');
     const send = document.getElementById('cf-send');
-    const email = 'hello@auronadvisors.com';
+    const email = 'info@auronadvisors.com';
     const say = (text, kind) => { status.textContent = text; status.className = 'status ' + kind; };
 
     form.addEventListener('submit', async (e) => {

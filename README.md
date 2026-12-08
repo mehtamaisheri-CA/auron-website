@@ -16,14 +16,15 @@ The website for **auronadvisors.com**: plain HTML, CSS and JavaScript, with no b
 | `contact.html` | Contact form |
 | `privacy.html` | Privacy policy |
 | `404.html` | Page not found |
-| `assets/site.css` | All styles |
-| `assets/site.js` | Mobile menu and contact form |
+| `site.css` | All styles |
+| `site.js` | Menus and contact form |
+| `*.png`, `*.jpg` | Logos, icons and leadership photos |
 | `render.yaml` | Render settings |
 | `sitemap.xml`, `robots.txt` | For Google |
 
 ## Publish it (one time)
 
-1. **GitHub:** create a new repository named `auron-website`. Click **uploading an existing file**, drag in *everything inside this folder* (including the `assets` folder), then click **Commit changes**.
+1. **GitHub:** create a new repository named `auron-website`. Click **uploading an existing file**, drag in *every file in this folder*, then click **Commit changes**.
 2. **Render:** sign up at render.com with your GitHub account. Click **New +** and choose **Static Site**, then pick the `auron-website` repo.
    - Branch: `main`
    - Build command: *(leave empty)*
@@ -43,7 +44,7 @@ The form uses Web3Forms, a free service that emails each submission to you.
 
 ## Check before launch
 
-- [ ] **Email:** the site uses `hello@auronadvisors.com`. Create that mailbox, or replace it in `assets/site.js` and the pages.
+- [ ] **Email:** the site uses `info@auronadvisors.com`. Create that mailbox, or replace it in `site.js` and the pages.
 - [ ] **Claims:** read every page and keep only what is true for your firm. Check especially:
   - the security controls on `security.html`
   - the software list on the home page
